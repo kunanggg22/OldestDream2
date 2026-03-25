@@ -9,6 +9,7 @@ class MainActivity : AppCompatActivity() {
         recycler.layoutManager = LinearLayoutManager(this)
 
         // DATA DUMMY (biar gampang test dulu)
+        // Hallooooo ini testing pushhhhh
         val mangas = listOf(
             Comic("Solo Leveling", "dummy", "https://via.placeholder.com/150"),
             Comic("Naruto", "dummy", "https://via.placeholder.com/150")
